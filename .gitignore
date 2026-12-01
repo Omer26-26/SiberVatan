@@ -1,0 +1,18 @@
+# Siber Vatan laboratuvarlarından indirilen veya analiz sırasında üretilen dosyalar.
+# Paylaşım izni ve içerik kontrolü yapılmadan Git geçmişine eklenmesin.
+/http-file-extraction/
+/network-traffic-analysis/
+/voip-packet-analysis/
+
+# Yeni laboratuvar çıktıları için varsayılan koruma.
+*.pcap
+*.pcapng
+*.pcmu
+*.wav
+*.zip
+*.7z
+*.cap
+*.har
+*.key
+*.pem
+*.env
